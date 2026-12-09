@@ -1,3 +1,4 @@
+# Generated from framework/config.yml in biggecrane/engineering-framework. Do not edit by hand.
 name: Story
 description: A change a user will notice
 type: Story
@@ -5,12 +6,26 @@ body:
   - type: textarea
     id: goal
     attributes:
-      label: User and goal
+      label: Goal
       description: Who needs this, what they need, and why.
     validations:
       required: true
   - type: textarea
-    id: criteria
+    id: acceptance-criteria
     attributes:
-      label: Acceptance criteria
-      description: Checks QA can run in the QA environment. Required before Ready, not at creation.
+      label: Acceptance Criteria
+      description: Checks QA can run in the QA environment. Required before Ready.
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+    validations:
+      required: false
+  - type: textarea
+    id: design-links
+    attributes:
+      label: Design Links
+    validations:
+      required: false

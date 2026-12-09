@@ -1,31 +1,21 @@
+# Generated from framework/config.yml in biggecrane/engineering-framework. Do not edit by hand.
 name: Bug
 description: Something works wrong outside production
 type: Bug
 body:
   - type: textarea
-    id: steps
+    id: what-is-broken
     attributes:
-      label: Steps to reproduce
+      label: What Is Broken
+      description: Expected versus actual.
     validations:
       required: true
   - type: textarea
-    id: expected
+    id: how-to-reproduce
     attributes:
-      label: Expected vs actual
+      label: How to Reproduce
     validations:
       required: true
-  - type: dropdown
-    id: environment
-    attributes:
-      label: Environment
-      options: [DEV, UAT, Staging, Other]
-    validations:
-      required: true
-  - type: input
-    id: environment_detail
-    attributes:
-      label: Environment detail
-      description: Optional. Build, URL, device, or browser.
   - type: textarea
     id: impact
     attributes:
@@ -33,3 +23,20 @@ body:
       description: Who it affects and how often.
     validations:
       required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - DEV
+        - UAT
+        - Staging
+        - Other
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+    validations:
+      required: false

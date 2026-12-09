@@ -1,16 +1,21 @@
-## What this changes
+<!-- Generated from framework/config.yml in biggecrane/engineering-framework. Do not edit by hand. -->
+
+## What This Changes
 
 ## Issue
 
-Refs #
+Closes #
 
-<!-- Refs, never Closes: the tester closes the issue after QA.
-No issue? Add the no-issue label (only for work faster to do than to document). -->
+<!-- Closes #N for the issue this PR finishes; merging moves it on the board. Refs #N for partial work. No issue? Add the no-issue label. -->
+
+## Complete, or Hidden How?
+
+<!-- On trunk, every PR is complete or hides its unfinished part behind a flag or abstraction. Say which. -->
 
 ## Checklist
 
-- [ ] Tests added or updated, and they pass
-- [ ] Docs updated in this PR, or none needed
 - [ ] Touches secrets, access, or an internet-facing endpoint: flagged for security review
-- [ ] Database or config changes ship in this PR
+- [ ] Docs updated in this PR, or none needed
+- [ ] Tests added or updated, and they pass
 - [ ] Rollback path known
+- [ ] Database or config changes ship in this PR

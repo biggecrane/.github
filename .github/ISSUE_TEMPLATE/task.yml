@@ -1,14 +1,24 @@
+# Generated from framework/config.yml in biggecrane/engineering-framework. Do not edit by hand.
 name: Task
 description: Technical work with no direct user change
 type: Task
 body:
   - type: textarea
-    id: what
+    id: what-and-why
     attributes:
-      label: What and why
+      label: What and Why
     validations:
       required: true
   - type: textarea
-    id: done
+    id: done-when
     attributes:
-      label: Done when
+      label: Done When
+      description: Required before Ready.
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+    validations:
+      required: false
