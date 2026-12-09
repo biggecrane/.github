@@ -1,3 +1,4 @@
+# Generated from framework/config.yml in biggecrane/engineering-framework. Do not edit by hand.
 name: Epic
 description: A body of work with a business outcome
 type: Epic
@@ -10,7 +11,21 @@ body:
     validations:
       required: true
   - type: textarea
-    id: measure
+    id: success-measure
     attributes:
-      label: Success measure
-      description: The number or fact that shows it worked.
+      label: Success Measure
+      description: The number or fact that shows it worked. Required before Ready.
+    validations:
+      required: false
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+    validations:
+      required: false
+  - type: textarea
+    id: child-issues
+    attributes:
+      label: Child Issues
+    validations:
+      required: false

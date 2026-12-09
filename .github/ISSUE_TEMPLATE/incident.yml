@@ -1,14 +1,23 @@
-name: Production incident
+# Generated from framework/config.yml in biggecrane/engineering-framework. Do not edit by hand.
+name: Production Incident
 description: Something is broken in production
 type: Bug
 body:
   - type: markdown
     attributes:
       value: The lead sets Severity, adds prod-defect (code defect) or support (data fix, user error, ops request), and adds unplanned if it enters the current sprint.
-  - type: textarea
-    id: broken
+  - type: dropdown
+    id: environment
     attributes:
-      label: What is broken
+      label: Environment
+      options:
+        - Production
+    validations:
+      required: true
+  - type: textarea
+    id: what-is-broken
+    attributes:
+      label: What Is Broken
       description: Steps to reproduce, or what the user saw.
     validations:
       required: true
@@ -19,3 +28,22 @@ body:
       description: Who is affected, how many, and since when.
     validations:
       required: true
+  - type: textarea
+    id: how-to-reproduce
+    attributes:
+      label: How to Reproduce
+    validations:
+      required: false
+  - type: textarea
+    id: root-cause
+    attributes:
+      label: Root Cause
+    validations:
+      required: false
+  - type: textarea
+    id: follow-up
+    attributes:
+      label: Follow-Up
+      description: The root-cause item (SWORD DUR-1).
+    validations:
+      required: false
