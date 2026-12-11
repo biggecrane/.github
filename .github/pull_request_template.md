@@ -6,7 +6,7 @@
 
 Closes #
 
-<!-- Closes #N for the issue this PR finishes; merging moves it on the board. Refs #N for partial work. No issue? Add the no-issue label. -->
+<!-- Closes #N when this PR finishes the issue (merging closes it and moves the board). Refs #N when linking without closing. Use both when closing one issue and referencing another. No issue? Add the no-issue label. -->
 
 ## Complete, or Hidden How?
 
